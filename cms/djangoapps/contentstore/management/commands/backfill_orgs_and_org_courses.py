@@ -23,7 +23,7 @@ class Command(BaseCommand):
     In Lilac and beyond, the edx-organizations models are enabled globally.
 
     This command exists to migrate pre-Lilac instances that did not enable
-    `FEATURES['ORGANIZATIONS_APP']`.
+    the ``ORGANIZATIONS_APP`` feature flag.
     It automatically creates all missing Organization and OrganizationCourse
     instances based on the course runs in the system (loaded from CourseOverview)
     and the V1 content libraries in the system (loaded from the Modulestore).
